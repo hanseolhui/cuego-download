@@ -67,7 +67,18 @@
     <h3>환불</h3>
     <p>App Store나 Google Play에서 구매하셨다면 환불은 Apple·Google의 환불 절차를 따릅니다. 그 밖의 경우는 메일로 알려 주세요.</p>
 
-    <h2>리모컨 · 감독 화면</h2>
+    <h2 id="remote-ko">리모컨 · 감독 화면</h2>
+    <h3>폰 한 대를 앰프에 연결해요. Wi-Fi가 필요한가요?</h3>
+    <p>한 번 가입하고 공연과 음원을 내려받았다면 Wi-Fi 없이 사용할 수 있어요. 폰의 블루투스 설정에서 리모컨을 연결하세요. ‘폰 리모컨 받기’는 꺼 두셔도 됩니다.</p>
+    <h3>사진 리모컨으로 GO를 누르려면 어떻게 하나요?</h3>
+    <ol>
+      <li>큐GO 1.3.26에서 <b>설정 → 연결 · 리모컨 → 블루투스 리모컨 · 키보드</b>를 여세요.</li>
+      <li>셔터가 볼륨키 신호를 보내면 <b>볼륨키로 큐GO 조작</b>을 켜세요. 재생·일시정지 버튼만 쓴다면 꺼 두세요.</li>
+      <li>셔터를 누르고 ‘다음 큐 (GO)’를 선택하세요. +와 −는 각각 지정할 수 있어요.</li>
+    </ol>
+    <p>인식된 볼륨키로는 음량을 조절할 수 없어요. 기기 본체 키도 포함됩니다. 음량은 시스템 설정이나 제어센터에서 조절하세요. 아이폰에서는 누르는 순간 음량이 잠깐 바뀔 수 있으며, 0%에서는 −, 100%에서는 +를 감지할 수 없어요. 기기마다 전달되는 버튼이 다르니 공연 전에 실제 리모컨으로 확인하세요.</p>
+    <h3>다른 기기에서 음악을 틀고 폰으로 조작하려면?</h3>
+    <p>음악이 나올 기기에서 ‘폰 리모컨 받기’를 켜고 무대를 여세요. 손에 든 폰에서는 ‘폰 리모컨으로 연결’을 누르세요.</p>
     <h3>폰 리모컨이 무대 기기를 못 찾아요</h3>
     <ul>
       <li>두 기기가 <b>같은 Wi-Fi</b>인지 확인하세요. 공연장 Wi-Fi가 기기끼리 연결을 막는 곳도 있습니다. 그럴 땐 폰의 핫스팟에 무대 기기를 붙이세요.</li>
@@ -100,7 +111,18 @@
     <h3>Refunds</h3>
     <p>Purchases from the App Store or Google Play are refunded through Apple's or Google's process. For anything else, email us.</p>
 
-    <h2>Remote and crew screen</h2>
+    <h2 id="remote-en">Remote and crew screen</h2>
+    <h3>Do I need Wi-Fi if my phone is connected to the amp?</h3>
+    <p>After signup, downloaded shows and audio work offline. Pair your remote in the phone’s Bluetooth settings. Leave “Accept a phone remote” off.</p>
+    <h3>How do I use a camera shutter for GO?</h3>
+    <ol>
+      <li>In CueGO 1.3.26, open <b>Settings → Connect · remote → Bluetooth remote &amp; keyboard</b>.</li>
+      <li>If the shutter sends a volume key, turn on <b>Use volume keys for CueGO</b>. You can leave it off for play/pause.</li>
+      <li>Press the shutter and choose “Next cue (GO)”. You can assign + and − separately.</li>
+    </ol>
+    <p>Volume keys received by CueGO, including device keys, no longer adjust volume. Use system settings or Control Center. On iPhone, volume can change briefly. The − key cannot be detected at zero, or + at full volume. Test before the show as key support varies by device.</p>
+    <h3>How do I control another device with my phone?</h3>
+    <p>On the device playing the music, turn on “Accept a phone remote” and open the stage. On your phone, select “Use as phone remote”.</p>
     <h3>My phone remote can't find the stage device</h3>
     <ul>
       <li>Make sure both are on the <b>same Wi-Fi</b>. Some venue networks block devices from seeing each other — join the stage device to your phone's hotspot instead.</li>
@@ -123,6 +145,7 @@
   }
   var saved = null; try { saved = localStorage.getItem('cuego-lang'); } catch (e) {}
   var q = new URLSearchParams(location.search).get('lang');
+  if (!q && /^#remote-(ko|en)$/.test(location.hash)) q = location.hash.slice(-2);
   setLang(q === 'en' || q === 'ko' ? q : saved || ((navigator.language || 'ko').toLowerCase().indexOf('ko') === 0 ? 'ko' : 'en'));
 </script>
 </body>
