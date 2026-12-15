@@ -25,7 +25,7 @@
 인터넷 리모컨·인터넷 스태프 화면에는 유료 이용권이 필요합니다. 월 4,900원 · 연 39,000원이며, 실제 결제 금액과 이용 조건은 구매 화면에서 확인하세요.
 iPhone·Android 앱에서 구매하고 같은 구매 이메일로 맥·윈도우 이용권을 연결할 수 있습니다. 등록 기기 최대 5대이며, Apple Watch는 연결된 iPhone의 등록을 사용합니다. 이용 기간이 끝나도 이미 시작한 공연을 중단하지 않습니다.
 
-1.3.26에서 기기 한 대와 두 대의 연결 설정을 나눴습니다. 폰에 앰프와 블루투스 리모컨을 연결하면 Wi-Fi 없이 공연할 수 있습니다. [사진 리모컨과 버튼 설정](https://hanseolhui.github.io/cuego-download/support.html#remote-ko)
+1.3.27의 ‘내 리모컨 등록’에서 기기가 전달하는 페이지 넘김·클릭·휠 신호에 GO나 일시정지를 지정하세요. 폰에 앰프와 블루투스 리모컨을 연결하면 내려받은 공연을 Wi-Fi 없이 진행할 수 있어요. [버튼 등록과 무음 시험](https://hanseolhui.github.io/cuego-download/support.html#remote-ko)
 
 음향 담당자용 ZIP의 음원은 원본이며 볼륨 변화·페이드·반복은 진행표에 따라 직접 조작해야 합니다.
 
@@ -43,7 +43,7 @@ iPhone·Android 앱에서 구매하고 같은 구매 이메일로 맥·윈도우
 Get CueGO on the App Store for iPhone and iPad. On Android, use Google Play or [the direct APK](https://github.com/hanseolhui/cuego-download/releases/latest/download/CueGO-android.apk).
 Basic local show preparation/playback and one remote on the same Wi-Fi are free after signup. Downloaded shows and audio can play offline. Internet remotes and internet crew screens require an active Pass. Purchase in the iPhone or Android app and link desktop access with the purchase email. Up to five registered devices; Apple Watch uses its paired iPhone’s slot. Expiry does not interrupt a performance already underway.
 
-Version 1.3.26 separates one-device and two-device setups. Pair a Bluetooth remote with the device connected to the amp to run downloaded shows offline. [Set up a shutter or other remote](https://hanseolhui.github.io/cuego-download/support.html#remote-en)
+Use Learn a button in 1.3.27 to assign GO or pause to supported page turns, clicks or scrolls. Pair a Bluetooth remote with the device connected to the amp to run downloaded shows offline. [Set up and test a remote](https://hanseolhui.github.io/cuego-download/support.html#remote-en)
 
 Audio in the sound-operator ZIP export remains original. The operator follows the running order to control fades, volume and loops manually.
 
