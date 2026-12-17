@@ -1,11 +1,11 @@
 {
   "macos": {
-    "version": "1.3.28",
-    "build": "20261217.1"
+    "version": "1.3.29",
+    "build": "20261217.2"
   },
   "windows": {
-    "version": "1.3.28",
-    "build": "101"
+    "version": "1.3.29",
+    "build": "102"
   },
   "ios": {
     "version": "1.3.27"
