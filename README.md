@@ -2,7 +2,7 @@
 
 공연 음악을 큐 순서대로, GO 하나로. 마술사·공연자를 위한 음악 큐 앱입니다.
 
-## 받기 (최신판)
+## 직접 다운로드 1.3.30
 
 | | 받기 |
 |---|---|
@@ -10,6 +10,12 @@
 | 🪟 윈도우 10·11 (64비트) | [설치 파일](https://github.com/hanseolhui/cuego-download/releases/latest/download/CueGO-windows-setup.exe) · [zip](https://github.com/hanseolhui/cuego-download/releases/latest/download/CueGO-windows.zip) |
 
 아이폰 · 아이패드는 앱스토어에서, 안드로이드는 Google Play 또는 [직접 설치용 APK](https://github.com/hanseolhui/cuego-download/releases/latest/download/CueGO-android.apk)로 받으세요.
+
+Google Play에서 설치했다면 Play에서 업데이트하세요. 직접 설치용 APK로 Play 설치본을 업데이트할 수 없습니다.
+
+## 1.3.30 변경 사항
+
+홈의 공연 카드와 무대 상단에 [스태프 링크](https://hanseolhui.github.io/cuego-download/support.html#crew-ko)가 생겼습니다. 실시간 보기는 재생 기기에 PRO 이용권이 필요합니다. 큰 화면에서는 왼쪽의 긴급 재생·일시정지와 오른쪽의 큰 GO를 구분했습니다. 멘트 음량은 처음에 15%로 설정되고, 기존에 저장한 값은 그대로 유지됩니다. 설정의 ‘다른 기기에 큐GO 설치’에서 설치 링크도 공유할 수 있습니다.
 
 ## 설치
 
@@ -41,6 +47,10 @@ iPhone·Android 앱에서 구매하고 같은 구매 이메일로 맥·윈도우
 | 🪟 Windows 10/11 (64-bit) | [Installer](https://github.com/hanseolhui/cuego-download/releases/latest/download/CueGO-windows-setup.exe) · [zip](https://github.com/hanseolhui/cuego-download/releases/latest/download/CueGO-windows.zip) |
 
 Get CueGO on the App Store for iPhone and iPad. On Android, use Google Play or [the direct APK](https://github.com/hanseolhui/cuego-download/releases/latest/download/CueGO-android.apk).
+If you installed from Google Play, update there. The direct APK cannot update a Play installation.
+
+**1.3.30** adds a [view-only crew link](https://hanseolhui.github.io/cuego-download/support.html#crew-en) on Home and on stage, clearer emergency playback controls on large screens, and shareable download links in Settings. Talk volume defaults to 15% and keeps any saved value.
+
 Basic local show preparation/playback and one remote on the same Wi-Fi are free after signup. Downloaded shows and audio can play offline. Internet remotes and internet crew screens require an active Pass. Purchase in the iPhone or Android app and link desktop access with the purchase email. Up to five registered devices; Apple Watch uses its paired iPhone’s slot. Expiry does not interrupt a performance already underway.
 
 In 1.3.29, assign supported zoom controls and use external volume keys on Android 10 or later while retaining the phone’s side buttons for volume. Press GO on the cue sheet to prepare the stage silently and again to run the first cue. Use Learn a button to assign GO or pause to supported page turns, clicks or scrolls. Pair a Bluetooth remote with the device connected to the amp to run downloaded shows offline. [Set up and test a remote](https://hanseolhui.github.io/cuego-download/support.html#remote-en)

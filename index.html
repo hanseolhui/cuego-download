@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>큐GO 받기 · CueGO Download</title>
-<meta name="description" content="큐GO — 공연 음악을 큐 순서대로, GO 하나로. 맥 · 윈도우 받기">
+<meta name="description" content="큐GO — 공연 음악을 큐 순서대로, GO 하나로. 맥 · 윈도우 · 안드로이드 받기">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <style>
@@ -20,8 +20,12 @@
   .main-btn { display:block; background:var(--ink); color:#0a0a0b; text-decoration:none; font-weight:800; font-size:19px;
               padding:18px 20px; border-radius:8px; margin-bottom:10px; }
   .sub { color:var(--dim); font-size:13px; margin-bottom:26px; }
-  .other { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-bottom:34px; }
+  .other { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-bottom:22px; }
   .other a { color:var(--ink); text-decoration:none; border:1px solid var(--line); border-radius:6px; padding:10px 14px; font-weight:700; font-size:14px; }
+  .files { margin:0 0 32px; font-size:13px; color:var(--dim); line-height:1.55; word-break:keep-all; overflow-wrap:anywhere; }
+  .files b { color:var(--ink); }
+  .files nav { display:flex; flex-wrap:wrap; gap:0 16px; justify-content:center; }
+  .files a { display:inline-flex; min-height:44px; align-items:center; color:var(--go); font-weight:700; text-underline-offset:3px; }
   .card { position:relative; background:var(--card); border:1px solid #2a2a2c; border-radius:8px; padding:24px 20px 18px; text-align:left; font-size:14px; line-height:1.6; color:var(--dim); }
   .card b { color:var(--ink); }
   .card a { color:var(--go); }
@@ -41,6 +45,11 @@
   <div class="sub" id="sub"></div>
 
   <div class="other" id="other"></div>
+  <section class="files">
+    <b id="version"></b>
+    <nav id="files"></nav>
+    <div id="play-note"></div>
+  </section>
 
   <div class="card"><span class="tape" id="tape">설치</span><div id="how"></div></div>
   <footer><a href="support.html" style="color:inherit">고객 지원 · Support</a> · <a href="privacy.html" style="color:inherit">개인정보처리방침 · Privacy</a><br>help@seoriarts.com · © SeoriArts</footer>
@@ -62,6 +71,7 @@
     and: { label: t('구글 플레이에서 받기', 'Get it on Google Play'), href: 'https://play.google.com/store/apps/details?id=com.seoriarts.cuego', sub: t('안드로이드 폰 · 태블릿', 'Android phone · tablet') },
   };
   const first = isIOS ? 'ios' : isAndroid ? 'and' : isWin ? 'win' : 'mac';
+  document.documentElement.lang = ko ? 'ko' : 'en';
   document.title = t('큐GO 받기', 'Download CueGO');
   document.getElementById('title').textContent = t('큐GO 받기', 'Download CueGO');
   document.getElementById('lead').textContent = t('공연 음악을 큐 순서대로, GO 하나로.', 'Your show music, cue by cue — one GO.');
@@ -70,6 +80,18 @@
   document.getElementById('sub').textContent = L[first].sub;
   document.getElementById('other').innerHTML = ['mac', 'win', 'ios', 'and'].filter(k => k !== first)
     .map(k => `<a href="${L[k].href}">${L[k].label}</a>`).join('');
+  const direct = document.getElementById('version');
+  direct.textContent = t('직접 다운로드 1.3.30', 'Direct downloads 1.3.30');
+  const files = document.getElementById('files');
+  files.setAttribute('aria-label', direct.textContent);
+  files.innerHTML = [
+    ['CueGO-android.apk', t('안드로이드 APK', 'Android APK')],
+    ['CueGO-mac.zip', t('맥 ZIP', 'Mac ZIP')],
+    ['CueGO-windows.zip', t('윈도우 ZIP', 'Windows ZIP')],
+  ].map(([file, label]) => `<a href="${base}${file}">${label}</a>`).join('');
+  document.getElementById('play-note').textContent = t(
+    'Google Play에서 설치했다면 Play에서 업데이트하세요. APK로 덮어쓸 수 없어요. 스토어별로 공개 시점이 달라요.',
+    'If you installed from Google Play, update there. The APK cannot update a Play installation. Store release dates may vary.');
   const how = {
     mac: t('<b>맥</b> — 받은 <b>CueGO-mac.dmg</b> 를 열고, <b>CueGO</b> 를 옆의 «응용 프로그램» 폴더로 끌어 놓으면 설치 끝.',
            '<b>Mac</b> — Open <b>CueGO-mac.dmg</b> and drag <b>CueGO</b> onto the Applications folder next to it. Done.'),
@@ -80,16 +102,17 @@
   };
   document.getElementById('tape').textContent = t('설치', 'INSTALL');
   document.getElementById('how').innerHTML = how[first] + '<br><br>' +
-    t('직접 다운로드 1.3.29 · 맥 · 윈도우 · 안드로이드 APK. 스토어별로 공개 시점이 달라요.',
-      'Direct downloads 1.3.29 for Mac, Windows and Android APK. Store availability may vary.') + '<br>' +
+    t('<b>스태프 링크</b> · 홈에서 선택한 공연이나 무대 상단에서 보기 전용 링크를 공유하세요. 실시간 보기에는 재생 기기의 PRO 이용권과 인터넷 연결이 필요해요.',
+      '<b>Crew link</b> · Share a view-only link from the selected show on Home or from the top of the stage. Live viewing requires PRO on the player and internet access.') +
+    ' <a href="support.html#crew-' + (ko ? 'ko' : 'en') + '">' + t('공유 및 해제 방법', 'Share or revoke a link') + '</a><br><br>' +
     t('<b>내 리모컨 등록</b>에서 같은 버튼을 두 번 누르고 동작을 고르세요. 큐시트에서 첫 GO는 무대 준비, 두 번째 GO는 첫 큐 실행입니다.',
       'In <b>Learn a button</b>, press the same button twice and choose an action. On the cue sheet, press GO once to prepare and again to start.') + '<br><br>' +
     t('<b>기기 한 대</b> · 앰프에 연결한 기기에 블루투스 리모컨을 페어링하세요. 내려받은 공연은 Wi-Fi 없이 진행할 수 있어요.',
       '<b>One device</b> · Pair a Bluetooth remote with the device connected to the amp. Downloaded shows work offline.') + '<br>' +
     t('<b>기기 두 대</b> · 음악이 나올 기기에서 ‘폰 리모컨 받기’를 켜고, 손에 든 폰으로 소리 없이 연결을 시험하세요.',
       '<b>Two devices</b> · Turn on “Accept a phone remote” on the player and test the connection silently from your phone.') + ' <a href="support.html#' + (ko ? 'remote-ko' : 'remote-en') + '">' + t('버튼 등록과 연결 시험', 'Set up and test a remote') + '</a><br><br>' +
-    t('가입 후 같은 Wi-Fi에서 폰 리모컨 한 대를 무료로 연결할 수 있습니다. 인터넷을 통한 폰 리모컨과 감독 화면에는 이용권이 필요합니다. 공연 중 이용 기간이 끝나도 연결은 유지됩니다.',
-      'After signup, one phone remote on the same Wi-Fi is free. A Pass is required for phone remotes and crew screens over the internet. Active connections stay open through the show.') + '<br><br><a href="https://apps.seoriarts.com/cuego-devices">' + t('구매 이메일로 등록 기기 관리', 'Manage devices with your purchase email') + '</a> · <a href="' + base + 'CueGO-android.apk">' + t('안드로이드 APK 직접 받기', 'Download Android APK') + '</a><br>' + t('Google Play로 설치했다면 스토어에서 업데이트하세요. 직접 APK는 Play 설치본 위에 설치되지 않습니다.', 'If you installed from Google Play, update through the store. The direct APK cannot update a Play installation.');
+    t('가입 후 같은 Wi-Fi에서 폰 리모컨 한 대를 무료로 연결할 수 있습니다. 인터넷을 통한 폰 리모컨과 스태프 화면에는 이용권이 필요합니다. 공연 중 이용 기간이 끝나도 연결은 유지됩니다.',
+      'After signup, one phone remote on the same Wi-Fi is free. A Pass is required for phone remotes and crew screens over the internet. Active connections stay open through the show.') + '<br><br><a href="https://apps.seoriarts.com/cuego-devices">' + t('구매 이메일로 등록 기기 관리', 'Manage devices with your purchase email') + '</a>';
 </script>
 </body>
 </html>

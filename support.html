@@ -99,8 +99,10 @@
       <li>재생 기기에서 ‘목록에 안 보이면 주소 확인’을 누르세요. 조작 폰의 ‘목록에 없으면 주소로 연결’에 주소와 포트 번호를 입력하세요. 기기 간 통신이 차단된 Wi-Fi에서는 주소로도 연결할 수 없어요.</li>
       <li>셀룰러나 서로 다른 네트워크에서는 양쪽 기기에 같은 계정으로 로그인하고 PRO 이용권을 연결하세요. 무대를 열고 폰의 ‘내 기기’에서 선택하면 코드 없이 연결돼요. ‘다른 계정용 인터넷 코드’는 다른 계정으로 연결할 때만 켜세요.</li>
     </ul>
-    <h3>감독님께 큐시트를 보여 주고 싶어요</h3>
-    <p>무대 기기 설정의 «감독 링크»에서 «복사»를 눌러 메시지로 보내세요. 받은 분은 앱 없이 브라우저로 지금 곡·신호 카운트다운·큐시트를 봅니다. 감독 링크로는 GO를 누를 수 없고, «링크 새로 만들기»를 누르면 예전 링크는 끊깁니다.</p>
+    <h3 id="crew-ko">스태프에게 큐시트를 보여 주려면?</h3>
+    <p>재생 기기의 홈에서 공연을 선택한 뒤 공연 카드나 무대 상단의 <b>스태프 링크</b>를 누르세요. <b>링크 복사</b> 또는 <b>공유</b>로 전달할 수 있어요.</p>
+    <p>공연을 시작하면 받은 사람은 앱 설치 없이 브라우저에서 현재 곡, 큐시트, 남은 시간을 볼 수 있어요. 보기 전용이라 GO나 음량은 조작할 수 없어요. 재생 기기에 PRO 이용권이 있어야 하며 양쪽 모두 인터넷에 연결되어 있어야 합니다.</p>
+    <p>같은 링크는 다음 공연에도 유효합니다. 공유를 마치면 <b>스태프 링크 → 이 링크 끄기</b>를 눌러 기존 링크를 해제하세요.</p>
   </section>
 
   <!-- ─────────────── English ─────────────── -->
@@ -157,8 +159,10 @@
       <li>Use the address and port shown on the player to connect by address on your phone. This also requires a network that allows devices to communicate.</li>
       <li>On cellular or different networks, sign in to the same account and activate your PRO pass on both devices. Open the stage and select your device on the phone to connect without a code. Enable “Internet code for other accounts” only when using another account.</li>
     </ul>
-    <h3>I want to show the cue sheet to the crew</h3>
-    <p>On the stage device, open Settings → "Crew link" and tap "Copy", then send it in a message. They open it in any browser to see the current track, cue countdowns and the cue sheet. The crew link can't press GO, and "New link" stops the old one.</p>
+    <h3 id="crew-en">How do I share the cue sheet with my crew?</h3>
+    <p>On the playback device, select a show on Home. Open <b>Crew link</b> on the show card or at the top of the stage, then use <b>Copy link</b> or <b>Share</b>.</p>
+    <p>When you start the show, viewers can see the current track, cue sheet and countdown in a browser. They cannot send GO or adjust volume. Live viewing requires PRO on the playback device and internet access on both devices.</p>
+    <p>The same link works for future shows. When you finish sharing, select <b>Crew link → Revoke this link</b> to stop access.</p>
   </section>
 
   <footer>큐GO · CueGO</footer>
@@ -173,7 +177,7 @@
   }
   var saved = null; try { saved = localStorage.getItem('cuego-lang'); } catch (e) {}
   var q = new URLSearchParams(location.search).get('lang');
-  if (!q && /^#remote-(ko|en)$/.test(location.hash)) q = location.hash.slice(-2);
+  if (!q && /^#(?:remote|crew)-(ko|en)$/.test(location.hash)) q = location.hash.slice(-2);
   setLang(q === 'en' || q === 'ko' ? q : saved || ((navigator.language || 'ko').toLowerCase().indexOf('ko') === 0 ? 'ko' : 'en'));
 </script>
 </body>
