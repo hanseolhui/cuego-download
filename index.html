@@ -81,7 +81,7 @@
   document.getElementById('other').innerHTML = ['mac', 'win', 'ios', 'and'].filter(k => k !== first)
     .map(k => `<a href="${L[k].href}">${L[k].label}</a>`).join('');
   const direct = document.getElementById('version');
-  direct.textContent = t('직접 다운로드 1.3.30', 'Direct downloads 1.3.30');
+  direct.textContent = t('직접 다운로드 1.3.32', 'Direct downloads 1.3.32');
   const files = document.getElementById('files');
   files.setAttribute('aria-label', direct.textContent);
   files.innerHTML = [
@@ -109,8 +109,8 @@
       'In <b>Learn a button</b>, press the same button twice and choose an action. On the cue sheet, press GO once to prepare and again to start.') + '<br><br>' +
     t('<b>기기 한 대</b> · 앰프에 연결한 기기에 블루투스 리모컨을 페어링하세요. 내려받은 공연은 Wi-Fi 없이 진행할 수 있어요.',
       '<b>One device</b> · Pair a Bluetooth remote with the device connected to the amp. Downloaded shows work offline.') + '<br>' +
-    t('<b>기기 두 대</b> · 음악이 나올 기기에서 ‘폰 리모컨 받기’를 켜고, 손에 든 폰으로 소리 없이 연결을 시험하세요.',
-      '<b>Two devices</b> · Turn on “Accept a phone remote” on the player and test the connection silently from your phone.') + ' <a href="support.html#' + (ko ? 'remote-ko' : 'remote-en') + '">' + t('버튼 등록과 연결 시험', 'Set up and test a remote') + '</a><br><br>' +
+    t('<b>기기 두 대</b> · 재생 기기에서 ‘폰 리모컨 받기’를 켜고 홈에서 ‘연결 시험’을 누르세요. 다른 폰에서는 ‘폰 리모컨’을 열고 ‘시험 GO’를 눌러 보세요.',
+      '<b>Two devices</b> · On the player, enable “Accept a phone remote” and choose “Test connection” on Home. On your phone, open “Remote” and press “Test GO”.') + ' <a href="support.html#' + (ko ? 'remote-ko' : 'remote-en') + '">' + t('버튼 등록과 연결 시험', 'Set up and test a remote') + '</a><br><br>' +
     t('가입 후 같은 Wi-Fi에서 폰 리모컨 한 대를 무료로 연결할 수 있습니다. 인터넷을 통한 폰 리모컨과 스태프 화면에는 이용권이 필요합니다. 공연 중 이용 기간이 끝나도 연결은 유지됩니다.',
       'After signup, one phone remote on the same Wi-Fi is free. A Pass is required for phone remotes and crew screens over the internet. Active connections stay open through the show.') + '<br><br><a href="https://apps.seoriarts.com/cuego-devices">' + t('구매 이메일로 등록 기기 관리', 'Manage devices with your purchase email') + '</a>';
 </script>
