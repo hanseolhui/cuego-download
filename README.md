@@ -2,7 +2,7 @@
 
 공연 음악을 큐 순서대로, GO 하나로. 마술사·공연자를 위한 음악 큐 앱입니다.
 
-## 직접 다운로드 1.3.32 · 윈도우 1.3.34
+## 직접 다운로드 1.3.32 · 윈도우 1.3.35
 
 | | 받기 |
 |---|---|
@@ -13,9 +13,14 @@
 
 Google Play에서 설치했다면 Play에서 업데이트하세요. 직접 설치용 APK로 Play 설치본을 업데이트할 수 없습니다.
 
-## 윈도우 1.3.34 변경 사항
+## 윈도우 1.3.35 변경 사항
 
-- GO를 누르거나 다음 곡으로 넘길 때 앱이 가끔 꺼지던 문제를 고쳤습니다.
+- 곡이 나오는 중이나 다음 곡으로 넘어가는 중에 창을 닫으면 앱이 비정상 종료되던 문제를 고쳤습니다.
+- 스태프 메모가 있는 곡에서도 무대 화면에 다음 GO 곡이 보입니다.
+- 이용권 화면의 «구독 관리 · 해지»에서 App Store와 Google Play 중 구독한 곳을 고를 수 있습니다.
+- 홈, 곡 설정, 스태프 화면, 무대 화면을 보기 쉽게 정리했습니다.
+- 로그아웃하거나 공연을 지우기 전에 무엇이 없어지는지 먼저 알려 줍니다.
+- 1.3.34에서는 GO를 누르거나 다음 곡으로 넘길 때 앱이 가끔 꺼지던 문제를 고쳤습니다.
 - 마이크로소프트 스토어에서 설치했다면 스토어에서 업데이트하세요. 스토어 공개 시점은 다를 수 있습니다.
 
 ## 1.3.32 변경 사항
@@ -56,7 +61,7 @@ iPhone·Android 앱에서 구매하고 같은 구매 이메일로 맥·윈도우
 Get CueGO on the App Store for iPhone and iPad. On Android, use Google Play or [the direct APK](https://github.com/hanseolhui/cuego-download/releases/latest/download/CueGO-android.apk).
 If you installed from Google Play, update there. The direct APK cannot update a Play installation.
 
-**Windows 1.3.34** fixes a problem where the app could close when you pressed GO or moved to the next track. If you installed from the Microsoft Store, update there. Store release dates may vary.
+**Windows 1.3.35** no longer crashes when you close the window while a track is playing or changing. The next GO track stays visible even when the current cue has a crew note, you can choose the App Store or Google Play when managing your subscription, and the main screens are easier to read. 1.3.34 fixed a problem where the app could close when you pressed GO or moved to the next track. If you installed from the Microsoft Store, update there. Store release dates may vary.
 
 **1.3.32** makes the phone remote and [view-only crew link](https://hanseolhui.github.io/cuego-download/support.html#crew-en) easier to find. Choose a show on Home and select Test connection to see the signal count and last input during a three-minute silent test. If a second controller changes the cue or playback while you press a button, releasing it no longer triggers a different action.
 
