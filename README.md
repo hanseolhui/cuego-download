@@ -2,7 +2,7 @@
 
 공연 음악을 큐 순서대로, GO 하나로. 마술사·공연자를 위한 음악 큐 앱입니다.
 
-## 직접 다운로드 1.3.32 · 윈도우 1.3.35
+## 직접 다운로드 1.3.32 · 윈도우 1.3.36
 
 | | 받기 |
 |---|---|
@@ -13,14 +13,12 @@
 
 Google Play에서 설치했다면 Play에서 업데이트하세요. 직접 설치용 APK로 Play 설치본을 업데이트할 수 없습니다.
 
-## 윈도우 1.3.35 변경 사항
+## 윈도우 1.3.36 변경 사항
 
-- 곡이 나오는 중이나 다음 곡으로 넘어가는 중에 창을 닫으면 앱이 비정상 종료되던 문제를 고쳤습니다.
-- 스태프 메모가 있는 곡에서도 무대 화면에 다음 GO 곡이 보입니다.
-- 이용권 화면의 «구독 관리 · 해지»에서 App Store와 Google Play 중 구독한 곳을 고를 수 있습니다.
-- 홈, 곡 설정, 스태프 화면, 무대 화면을 보기 쉽게 정리했습니다.
-- 로그아웃하거나 공연을 지우기 전에 무엇이 없어지는지 먼저 알려 줍니다.
-- 1.3.34에서는 GO를 누르거나 다음 곡으로 넘길 때 앱이 가끔 꺼지던 문제를 고쳤습니다.
+- PC나 노트북을 리모컨으로 쓸 때, 방향키로 GO를 보낸 뒤 엔터를 누르면 연결이 끊기거나 다른 단추가 눌리던 문제를 고쳤습니다.
+- ‘폰 리모컨’의 이름이 ‘큐GO 리모컨’으로 바뀌었습니다. 폰, 태블릿, PC, 노트북을 모두 리모컨으로 쓸 수 있습니다. 아이폰, 안드로이드, 맥의 1.3.32에서는 아직 ‘폰 리모컨’으로 보입니다.
+- 이용권 화면에서 PRO로 할 수 있는 일을 더 쉬운 말로 설명합니다.
+- 1.3.35에서는 곡이 나오는 중에 창을 닫으면 앱이 비정상 종료되던 문제를 고치고, 주요 화면을 보기 쉽게 정리했습니다.
 - 마이크로소프트 스토어에서 설치했다면 스토어에서 업데이트하세요. 스토어 공개 시점은 다를 수 있습니다.
 
 ## 1.3.32 변경 사항
@@ -61,7 +59,7 @@ iPhone·Android 앱에서 구매한 뒤, 폰의 이용권 화면에 보이는 �
 Get CueGO on the App Store for iPhone and iPad. On Android, use Google Play or [the direct APK](https://github.com/hanseolhui/cuego-download/releases/latest/download/CueGO-android.apk).
 If you installed from Google Play, update there. The direct APK cannot update a Play installation.
 
-**Windows 1.3.35** no longer crashes when you close the window while a track is playing or changing. The next GO track stays visible even when the current cue has a crew note, you can choose the App Store or Google Play when managing your subscription, and the main screens are easier to read. 1.3.34 fixed a problem where the app could close when you pressed GO or moved to the next track. If you installed from the Microsoft Store, update there. Store release dates may vary.
+**Windows 1.3.36** fixes a problem on a PC or laptop used as a remote: pressing Enter after sending GO with an arrow key could disconnect it or trigger another button. “Phone remote” is now called “CueGO remote”, because phones, tablets, PCs and laptops can all be used as remotes. iPhone, Android and Mac 1.3.32 still say “Phone remote”. The Pass screen explains PRO in plainer words. 1.3.35 fixed a crash when closing the window while a track was playing. If you installed from the Microsoft Store, update there. Store release dates may vary.
 
 **1.3.32** makes the phone remote and [view-only crew link](https://hanseolhui.github.io/cuego-download/support.html#crew-en) easier to find. Choose a show on Home and select Test connection to see the signal count and last input during a three-minute silent test. If a second controller changes the cue or playback while you press a button, releasing it no longer triggers a different action.
 
