@@ -41,7 +41,7 @@ Google Play에서 설치했다면 Play에서 업데이트하세요. 직접 설�
 
 가입 후 기본 로컬 공연 준비·실행과 같은 Wi-Fi에서 폰 리모컨 1대 연결은 무료입니다. 내려받은 공연·음원은 인터넷 없이 재생할 수 있습니다.
 인터넷 리모컨·인터넷 스태프 화면에는 유료 이용권이 필요합니다. 월 4,900원 · 연 39,000원이며, 실제 결제 금액과 이용 조건은 구매 화면에서 확인하세요.
-iPhone·Android 앱에서 구매하고 같은 구매 이메일로 맥·윈도우 이용권을 연결할 수 있습니다. 등록 기기 최대 5대이며, Apple Watch는 연결된 iPhone의 등록을 사용합니다. 이용 기간이 끝나도 이미 시작한 공연을 중단하지 않습니다.
+iPhone·Android 앱에서 구매한 뒤, 폰의 이용권 화면에 보이는 코드를 맥·윈도우에 입력하거나 이용권을 연결한 큐GO 계정으로 로그인해 쓸 수 있습니다. 등록 기기 최대 5대이며, Apple Watch는 연결된 iPhone의 등록을 사용합니다. 이용 기간이 끝나도 이미 시작한 공연을 중단하지 않습니다.
 
 1.3.29부터 외부 리모컨이 보내는 확대·축소 신호도 등록할 수 있습니다. Android 10 이상에서는 외부 기기로 확인된 볼륨키를 바로 등록하고 폰 본체 버튼은 음량 조절에 쓰세요. 큐시트에서 리모컨 GO를 한 번 누르면 무대가 준비되고, 다시 누르면 첫 큐가 실행됩니다. ‘내 리모컨 등록’에서 기기가 전달하는 페이지 넘김·클릭·휠 신호에 GO나 일시정지를 지정하세요. 폰에 앰프와 블루투스 리모컨을 연결하면 내려받은 공연을 Wi-Fi 없이 진행할 수 있어요. [버튼 등록과 무음 시험](https://hanseolhui.github.io/cuego-download/support.html#remote-ko)
 
@@ -65,7 +65,7 @@ If you installed from Google Play, update there. The direct APK cannot update a 
 
 **1.3.32** makes the phone remote and [view-only crew link](https://hanseolhui.github.io/cuego-download/support.html#crew-en) easier to find. Choose a show on Home and select Test connection to see the signal count and last input during a three-minute silent test. If a second controller changes the cue or playback while you press a button, releasing it no longer triggers a different action.
 
-Basic local show preparation/playback and one remote on the same Wi-Fi are free after signup. Downloaded shows and audio can play offline. Internet remotes and internet crew screens require an active Pass. Purchase in the iPhone or Android app and link desktop access with the purchase email. Up to five registered devices; Apple Watch uses its paired iPhone’s slot. Expiry does not interrupt a performance already underway.
+Basic local show preparation/playback and one remote on the same Wi-Fi are free after signup. Downloaded shows and audio can play offline. Internet remotes and internet crew screens require an active Pass. Purchase in the iPhone or Android app, then enter the code shown on your phone’s Pass screen on your Mac or PC, or sign in there with the CueGO account linked to your Pass. Up to five registered devices; Apple Watch uses its paired iPhone’s slot. Expiry does not interrupt a performance already underway.
 
 In 1.3.29, assign supported zoom controls and use external volume keys on Android 10 or later while retaining the phone’s side buttons for volume. Press GO on the cue sheet to prepare the stage silently and again to run the first cue. Use Learn a button to assign GO or pause to supported page turns, clicks or scrolls. Pair a Bluetooth remote with the device connected to the amp to run downloaded shows offline. [Set up and test a remote](https://hanseolhui.github.io/cuego-download/support.html#remote-en)
 
