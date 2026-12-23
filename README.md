@@ -71,7 +71,7 @@ In 1.3.29, assign supported zoom controls and use external volume keys on Androi
 
 Audio in the sound-operator ZIP export remains original. The operator follows the running order to control fades, volume and loops manually.
 
-등록 기기 관리: https://apps.seoriarts.com/cuego-devices
+등록 기기 관리: 큐GO 설정 → 이용권 → 등록 기기 관리 ([이용권 안내](https://hanseolhui.github.io/cuego-download/support.html#pass-ko)) / Manage devices: CueGO Settings → Pass → Manage devices ([Pass help](https://hanseolhui.github.io/cuego-download/support.html#pass-en))
 Android 직접 설치: https://github.com/hanseolhui/cuego-download/releases/latest/download/CueGO-android.apk
 
 Google Play 설치본은 Play 스토어에서 업데이트하세요. 직접 APK는 Play 설치본과 서명이 달라 덮어설치할 수 없습니다. / Update Google Play installations through Google Play. Direct APKs use a different signing key and cannot update Play installations.
