@@ -2,7 +2,7 @@
 
 공연 음악을 큐 순서대로, GO 하나로. 마술사·공연자를 위한 음악 큐 앱입니다.
 
-## 직접 다운로드 1.3.32 · 윈도우 1.3.36
+## 직접 다운로드 1.3.36
 
 | | 받기 |
 |---|---|
@@ -13,13 +13,16 @@
 
 Google Play에서 설치했다면 Play에서 업데이트하세요. 직접 설치용 APK로 Play 설치본을 업데이트할 수 없습니다.
 
-## 윈도우 1.3.36 변경 사항
+## 1.3.36 변경 사항
 
-- PC나 노트북을 리모컨으로 쓸 때, 방향키로 GO를 보낸 뒤 엔터를 누르면 연결이 끊기거나 다른 단추가 눌리던 문제를 고쳤습니다.
-- ‘폰 리모컨’의 이름이 ‘큐GO 리모컨’으로 바뀌었습니다. 폰, 태블릿, PC, 노트북을 모두 리모컨으로 쓸 수 있습니다. 아이폰, 안드로이드, 맥의 1.3.32에서는 아직 ‘폰 리모컨’으로 보입니다.
+- 재생 중에 케이블이나 블루투스 연결이 빠지면 무대도 함께 일시정지하고 이유를 알려 줍니다. GO를 누르면 멈춘 곡이 이어집니다. (아이폰, 안드로이드)
+- 안드로이드에서 다른 앱에 다녀온 뒤 리모컨의 첫 GO가 나가지 않던 문제를 고쳤습니다.
+- 무대에서 지금 곡과 시간, 다음 곡을 더 쉽게 볼 수 있습니다.
+- 큐GO 리모컨을 키보드로 조작할 때, 방향키로 GO를 보낸 뒤 엔터를 누르면 연결이 끊기거나 다른 단추가 눌리던 문제를 고쳤습니다.
+- ‘폰 리모컨’의 이름이 ‘큐GO 리모컨’으로 바뀌었습니다. 폰, 태블릿, PC, 노트북을 모두 리모컨으로 쓸 수 있습니다. 1.3.32에서는 ‘폰 리모컨’으로 보입니다.
 - 이용권 화면에서 PRO로 할 수 있는 일을 더 쉬운 말로 설명합니다.
-- 1.3.35에서는 곡이 나오는 중에 창을 닫으면 앱이 비정상 종료되던 문제를 고치고, 주요 화면을 보기 쉽게 정리했습니다.
-- 마이크로소프트 스토어에서 설치했다면 스토어에서 업데이트하세요. 스토어 공개 시점은 다를 수 있습니다.
+- 윈도우에서 곡이 나오는 중에 창을 닫으면 앱이 비정상 종료되던 문제를 고쳤습니다.
+- 스토어에서 설치했다면 그 스토어에서 업데이트하세요. 스토어마다 공개 시점이 다를 수 있습니다.
 
 ## 1.3.32 변경 사항
 
@@ -37,7 +40,7 @@ Google Play에서 설치했다면 Play에서 업데이트하세요. 직접 설�
 
 ## 이용권
 
-가입 후 기본 로컬 공연 준비·실행과 같은 Wi-Fi에서 폰 리모컨 1대 연결은 무료입니다. 내려받은 공연·음원은 인터넷 없이 재생할 수 있습니다.
+가입 후 기본 로컬 공연 준비·실행과 같은 Wi-Fi에서 큐GO 리모컨 1대 연결은 무료입니다. 내려받은 공연·음원은 인터넷 없이 재생할 수 있습니다.
 인터넷 리모컨·인터넷 스태프 화면에는 유료 이용권이 필요합니다. 월 4,900원 · 연 39,000원이며, 실제 결제 금액과 이용 조건은 구매 화면에서 확인하세요.
 iPhone·Android 앱에서 구매한 뒤, 폰의 이용권 화면에 보이는 코드를 맥·윈도우에 입력하거나 이용권을 연결한 큐GO 계정으로 로그인해 쓸 수 있습니다. 등록 기기 최대 5대이며, Apple Watch는 연결된 iPhone의 등록을 사용합니다. 이용 기간이 끝나도 이미 시작한 공연을 중단하지 않습니다.
 
@@ -59,7 +62,7 @@ iPhone·Android 앱에서 구매한 뒤, 폰의 이용권 화면에 보이는 �
 Get CueGO on the App Store for iPhone and iPad. On Android, use Google Play or [the direct APK](https://github.com/hanseolhui/cuego-download/releases/latest/download/CueGO-android.apk).
 If you installed from Google Play, update there. The direct APK cannot update a Play installation.
 
-**Windows 1.3.36** fixes a problem on a PC or laptop used as a remote: pressing Enter after sending GO with an arrow key could disconnect it or trigger another button. “Phone remote” is now called “CueGO remote”, because phones, tablets, PCs and laptops can all be used as remotes. iPhone, Android and Mac 1.3.32 still say “Phone remote”. The Pass screen explains PRO in plainer words. 1.3.35 fixed a crash when closing the window while a track was playing. If you installed from the Microsoft Store, update there. Store release dates may vary.
+**1.3.36** pauses the stage and tells you why when a cable or Bluetooth connection drops during playback on iPhone and Android; press GO to continue. On Android, the first GO from a remote is no longer lost after you return from another app. The current track, time and next track are easier to read on stage. When you control a CueGO remote from a keyboard, pressing Enter after sending GO with an arrow key no longer disconnects it or triggers another button. “Phone remote” is now called “CueGO remote”, because phones, tablets, PCs and laptops can all be used as remotes; 1.3.32 still says “Phone remote”. The Pass screen explains PRO in plainer words. On Windows, closing the window while a track is playing no longer crashes the app. If you installed from a store, update there. Store release dates may vary.
 
 **1.3.32** makes the phone remote and [view-only crew link](https://hanseolhui.github.io/cuego-download/support.html#crew-en) easier to find. Choose a show on Home and select Test connection to see the signal count and last input during a three-minute silent test. If a second controller changes the cue or playback while you press a button, releasing it no longer triggers a different action.
 
